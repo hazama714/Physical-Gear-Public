@@ -32,3 +32,6 @@ Copyright (c) 2026 Studio Hazama 714.
 
 監査済みのArduino firmwareとPhysical Gear Public Unity C# sourceを[src/](src/README.md)に公開しています。BOOTH無料版v0.1.0-betaの配布ZIPは変更していません。
 
+## Free STL files
+
+無料版v0.1.0-betaの3Dプリント用STL（全14点）は[stl/](stl/README.md)から個別に確認・取得できます。支援版限定のHand.stlは含みません。
