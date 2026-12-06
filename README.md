@@ -27,3 +27,8 @@ v0.1.0-betaのGitHub配布にはWindows EXE版は含まれません。現時点�
 v0.1.0-beta — 公開中
 
 Copyright (c) 2026 Studio Hazama 714.
+
+## Source code
+
+監査済みのArduino firmwareとPhysical Gear Public Unity C# sourceを[src/](src/README.md)に公開しています。BOOTH無料版v0.1.0-betaの配布ZIPは変更していません。
+
