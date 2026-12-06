@@ -1,0 +1,3 @@
+*.cs -text
+*.ino -text
+*.txt -text
